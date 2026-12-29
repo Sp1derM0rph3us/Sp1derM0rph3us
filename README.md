@@ -13,13 +13,11 @@
 <br>
 <br>
 
-I'm **SpiderMorpheus**, a.k.a Sp1d3rM, founder and Chief of Adversary Operations of **[Tocaia Adversary Operations](https://tocaiaops.com/)**. I'm a Sr. Red Team Operator and Penetration Tester specialized in exploit & malware development, a researcher and a writer. I've been in the industry for over 4 years and had the opportunity to lead and execute engagements against highly hardened environments in the financial, energy, chemical and software sectors across LATAM and global markets.
-
-Everything that can be hacked peaks my interest, but I focus in post-exploitation, binary exploitation, malware development, social engineering and intelligence operations. I've had the amazing opportunity to talk at **Security BSidesSP 2026**, where I spoke about one of my researches: **S3 Bucket Poisoning**. You can read the original article [here](https://spiderm.medium.com/buckets-of-poison-using-s3-buckets-to-exploit-humans-271fda69bf0f).
+I'm **SpiderMorpheus**, a.k.a Sp1d3rM, founder and Chief of Adversary Operations of **[Tocaia Adversary Operations](https://tocaiaops.com/)**. Everything that can be hacked peaks my interest, but I focus in post-exploitation, binary exploitation, malware development, social engineering and intelligence operations. I've had the amazing opportunity to talk at **Security BSidesSP 2026**, where I spoke about one of my researches: **S3 Bucket Poisoning**. You can read the original article [here](https://spiderm.medium.com/buckets-of-poison-using-s3-buckets-to-exploit-humans-271fda69bf0f).
 
 I also integrate an independent computer science and security research group called ANTEIKU. You can read one of our articles [@ ANTEIKU](https://anteiku.fun/)
 
-Here, you can find scripts and tools I've personally made that are not big enough to gain a spot in Tocaia's official repositories. I'm also a music producer, beatmaker and guitarist deeply in love with pop culture and Mike Pondsmith's Cyberpunk.
+Here, you can find scripts and tools I've personally made that are not big enough to gain a spot in Tocaia's official repositories. In the free time: music producer, beatmaker and guitarist deeply in love with pop culture and Mike Pondsmith's Cyberpunk.
 
 <br>
 <br>
